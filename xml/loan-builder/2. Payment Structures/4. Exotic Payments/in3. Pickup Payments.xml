@@ -8,15 +8,15 @@
   <PmtStream Begin="2019-02-01" Term="24" />
 
   <!-- Pickup Payments
-    Suppose someone wanted to make an additional thousand dollars 
+    Suppose someone wanted to make an additional thousand dollars
     to each December payment. These types of payments are referred to
-    as "pickup payments". One replaces the desired payments with the new
-    payment definition. Since the default payment type is "CalcPmt",
-    the following PmtStream definition defines December payments
-    as the calculated payment plus the "Amount" defined.
+    as "pickup payments". Using <EditPmts> with Month="12" and
+    PmtType="CalcPmt" defines December payments as the calculated
+    payment plus the "Amount" defined.
   -->
-  <PmtStream 
-    Begin="0000-12-00"  
+  <EditPmts
+    Month="12"
+    PmtType="CalcPmt"
     Amount="1000.00" />
   
 

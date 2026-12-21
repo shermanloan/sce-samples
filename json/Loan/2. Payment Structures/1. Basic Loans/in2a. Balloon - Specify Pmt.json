@@ -15,19 +15,22 @@
       }
     ],
     "// ": "Balloons of this type are specified as equal payment loans except",
-    "//_": "the payment is fixed ('FixedPmt'), not calculated. We then replace",
+    "//_": "the payment is fixed ('FixedPmt'), not calculated. We then edit",
     "//-": "the last payment (in this example, payment #12) with a payment",
-    "//!": "type of 'CalcPmt'.",
+    "//!": "type of 'CalcPmt' using EditPmts.",
     "PmtStreams": [
       {
         "Date": "2019-02-01",
         "PmtType": "FixedPmt",
         "Amount": "50.00",
         "Term": "12"
-      },
+      }
+    ],
+    "EditPmts": [
       {
-        "Date": "0012-00-00",
-        "PmtType": "CalcPmt"
+        "Index": "12",
+        "PmtType": "CalcPmt",
+        "Amount": "0"
       }
     ]
   }

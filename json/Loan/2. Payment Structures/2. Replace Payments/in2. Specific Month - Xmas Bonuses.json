@@ -13,21 +13,25 @@
         "IntRate": "5.000"
       }
     ],
-    "// " : "Christmas Bonuses - suppose December payments are three thousand", 
-    "//_" : "and five thousand dollars. Then specific YYYY-MM-00 combinations", 
-    "//-" : "are established for those specific month & years.",
+    "// " : "Christmas Bonuses - suppose December payments are three thousand",
+    "//_" : "and five thousand dollars. Use EditPmts with specific Year and",
+    "//-" : "Month combinations to target those payments.",
     "PmtStreams": [
       {
         "Date": "2019-02-01",
         "Term": "24"
-      },
+      }
+    ],
+    "EditPmts": [
       {
-        "Date": "2019-12-00",
+        "Year": "2019",
+        "Month": "12",
         "PmtType": "FixedPmt",
         "Amount": "3000.00"
       },
       {
-        "Date": "2020-12-00",
+        "Year": "2020",
+        "Month": "12",
         "PmtType": "FixedPmt",
         "Amount": "5000.00"
       }

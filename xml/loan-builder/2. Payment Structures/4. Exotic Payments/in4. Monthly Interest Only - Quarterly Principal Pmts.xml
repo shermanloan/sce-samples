@@ -7,7 +7,7 @@
   <EditInterest Date="2019-01-01" IntRate="5.000" AccrualCode="304"/>
 
   <!-- Monthly Interest Only
-     First, establish the full term of the monthly interst paymets.
+     First, establish the full term of the monthly interest payments.
   -->
   <PmtStream
     PmtType="PayInt" 
@@ -15,15 +15,15 @@
     Term="12" />
 
   <!-- Quarterly Principal + Final Payoff
-    Quarterly principal payments will be made, beginning on April.
-    The SCEX automatically calculates the final payment to amortize the
-    loan properly.
+    Quarterly principal payments will be made every 3rd payment starting in
+    April (payment #3). The SCEX automatically calculates the final payment
+    to amortize the loan properly.
   -->
-  <PmtStream
-    PPY="4"
-    PmtType="PayInt" 
-    Begin="2019-04-01" 
-    Amount="100.00"
-    Term="4" />
+  <EditPmts
+    Index="1-12"
+    Start="3"
+    Step="3"
+    PmtType="PayInt"
+    Amount="100.00" />
  
 </inLOAN_BUILDER>

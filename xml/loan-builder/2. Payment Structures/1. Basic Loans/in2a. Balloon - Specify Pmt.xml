@@ -10,8 +10,8 @@
 
     Balloons of this type are specified as equal payment loans except that
     the payment is fixed ("FixedPmt"), not calculated.
-    We then replace the last payment (in this example, payment #12) with a
-    payment type of "CalcPmt".
+    We then edit the last payment (in this example, payment #12) with a
+    payment type of "CalcPmt" using <EditPmts>.
 
   -->
 
@@ -21,8 +21,9 @@
     Amount="50.00"
     Term="12" />
 
-  <PmtStream 
-    Begin="0012-00-00" 
-    PmtType="CalcPmt" />
+  <EditPmts
+    Index="12"
+    PmtType="CalcPmt"
+    Amount="0" />
 
 </inLOAN_BUILDER>

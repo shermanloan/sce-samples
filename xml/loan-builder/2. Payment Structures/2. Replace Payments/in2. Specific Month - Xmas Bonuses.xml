@@ -9,11 +9,11 @@
 
   <!-- Christmas Bonuses
     Suppose December payments are three thousand and five thousand dollars.
-    Then specific YYYY-MM-00 combinations are established for those specific
-    months.
+    Use <EditPmts> with specific Year and Month combinations to target those
+    payments.
   -->
 
-  <PmtStream PmtType="FixedPmt" Amount="3000.00" Begin="2019-12-00" />
-  <PmtStream PmtType="FixedPmt" Amount="5000.00" Begin="2020-12-00" />
+  <EditPmts Year="2019" Month="12" PmtType="FixedPmt" Amount="3000.00" />
+  <EditPmts Year="2020" Month="12" PmtType="FixedPmt" Amount="5000.00" />
 
 </inLOAN_BUILDER>

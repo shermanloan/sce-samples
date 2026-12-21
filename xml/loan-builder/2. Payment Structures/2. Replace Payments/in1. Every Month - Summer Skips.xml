@@ -8,14 +8,11 @@
   <PmtStream Begin="2019-02-01" Term="24" />
 
   <!-- Skip Summer Months
-    Make the begin date 0000-MM-00 to replace each month, MM, of a payment
-    stream to a specific amount. The default amount is zero so
-    leaving out the "Amount" is the same as Amount="".
+    Use <EditPmts> with Month="6-8" and PmtType="FixedPmt", Amount="0.00"
+    to skip June, July, and August each year.
   -->
 
-  <PmtStream PmtType="FixedPmt" Begin="0000-06-00" Amount="0.00"/>
-  <PmtStream PmtType="FixedPmt" Begin="0000-07-00" />
-  <PmtStream PmtType="FixedPmt" Begin="0000-08-00" />
+  <EditPmts Month="6-8" PmtType="FixedPmt" Amount="0.00" />
 
 
 </inLOAN_BUILDER>

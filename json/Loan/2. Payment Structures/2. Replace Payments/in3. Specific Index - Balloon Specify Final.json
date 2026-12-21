@@ -14,16 +14,17 @@
       }
     ],
     "// " : "Specify Pmt Index - Specify Final Balloon",
-    "//_" : "Set the year portion of the 'Begin' field to the desired payment",
-    "//-" : "index number. NNNN-00-00, where N is a left zero-filled represen-",
-    "//!" : "tation of the payment index.",
+    "//_" : "Use EditPmts with the Index field set to the desired payment",
+    "//-" : "index number.",
     "PmtStreams": [
       {
         "Date": "2019-02-01",
         "Term": "24"
-      },
+      }
+    ],
+    "EditPmts": [
       {
-        "Date": "0024-00-00",
+        "Index": "24",
         "PmtType": "FixedPmt",
         "Amount": "10000.00"
       }

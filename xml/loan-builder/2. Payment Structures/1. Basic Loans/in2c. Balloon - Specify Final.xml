@@ -9,11 +9,9 @@
   <!-- Balloon: Specify Final Pmt
 
     1. Establish a payment stream of CalcPmt payments (default).
-    2. Replace the final payment with a specified payment. Replace payments
-       can be specified several ways (See the "Replace payment" directory for more
-       or consult the manual for a full explanation).
-
-    Note: If the "Term" attribute is eliminated, the SCEX assumes a term of "1".
+    2. Edit the final payment with a specified payment using <EditPmts>.
+       Payments can be targeted several ways (See the "Replace Payments"
+       directory for more or consult the manual for a full explanation).
 
   -->
 
@@ -21,8 +19,8 @@
     Begin="2019-02-01" 
     Term="12" />
 
-  <PmtStream
-    Begin="0012-00-00"
+  <EditPmts
+    Index="12"
     PmtType="FixedPmt"
     Amount="500.00" />
 

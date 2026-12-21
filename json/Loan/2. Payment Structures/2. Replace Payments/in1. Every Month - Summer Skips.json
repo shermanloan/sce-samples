@@ -13,27 +13,20 @@
         "IntRate": "5.000"
       }
     ],
-    "// " : "Skip Summer Months - Make the begin date 0000-MM-00 to replace each", 
-    "//_" : "month, MM, of a payment stream to a specific amount. The default", 
-    "//-" : "amount is zero so leaving out the 'Amount' field is the same as",
-    "//!" : "specifying 'Amount'='0.00'.",
+    "// " : "Skip Summer Months - Use EditPmts with Month='6-8' and",
+    "//_" : "PmtType='FixedPmt', Amount='0.00' to skip June, July, and August",
+    "//-" : "each year.",
     "PmtStreams": [
       {
         "Date": "2019-02-01",
         "Term": "24"
-      },
+      }
+    ],
+    "EditPmts": [
       {
-        "Date": "0000-06-00",
+        "Month": "6-8",
         "PmtType": "FixedPmt",
         "Amount": "0.00"
-      },
-      {
-        "Date": "0000-07-00",
-        "PmtType": "FixedPmt"
-      },
-      {
-        "Date": "0000-08-00",
-        "PmtType": "FixedPmt"
       }
     ]
   }

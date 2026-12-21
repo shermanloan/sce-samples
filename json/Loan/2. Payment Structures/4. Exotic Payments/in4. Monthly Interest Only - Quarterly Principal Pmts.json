@@ -16,20 +16,23 @@
     ],
     "PmtStreams": [
       {
-        "// " : "First, establish the full term of the monthly interst paymets.",
+        "// " : "First, establish the full term of the monthly interest payments.",
         "Date": "2019-02-01",
         "PmtType": "PayInt",
         "Term": "12"
-      },
+      }
+    ],
+    "EditPmts": [
       {
-        "// " : "Quarterly Principal + Final Payoff - Quarterly principal", 
-        "//_" : "payments will be made, beginning in April. The SCE auto-", 
-        "//-" : "matically calculates the final payment to amortize the loan.",
-        "Date": "2019-04-01",
+        "// " : "Quarterly Principal + Final Payoff - Quarterly principal",
+        "//_" : "payments will be made every 3rd payment starting in April",
+        "//-" : "(payment #3). The SCE automatically calculates the final",
+        "//!" : "payment to amortize the loan.",
+        "Index": "1-12",
+        "Start": "3",
+        "Step": "3",
         "PmtType": "PayInt",
-        "Amount": "100.00",
-        "Term": "4",
-        "PPY": "4"
+        "Amount": "100.00"
       }
     ]
   }

@@ -16,19 +16,20 @@
     ],
     "// " : "Balloon: Specify Final Payment",
     "//_" : "1. Establish a payment stream of CalcPmt payments (default).",
-    "//-" : "2. Replace the final payment with a specified payment. Replace",
-    "//!" : "payments can be specified several ways (See the 'Replace Payments'",
+    "//-" : "2. Edit the final payment with a specified payment using EditPmts.",
+    "//!" : "Payments can be targeted several ways (See the 'Replace Payments'",
     "//|" : "directory for more or consult the manual for a full explanation).",
     "PmtStreams": [
       {
         "Date": "2019-02-01",
         "Term": "12"
-      },
+      }
+    ],
+    "EditPmts": [
       {
-        "Date": "0012-00-00",
+        "Index": "12",
         "PmtType": "FixedPmt",
-        "Amount": "500.00",
-        "// " : "Note that if the 'Term' field is eliminated, the SCE assumes a term of 1."
+        "Amount": "500.00"
       }
     ]
   }
